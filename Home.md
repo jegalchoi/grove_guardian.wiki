@@ -1,6 +1,6 @@
 Welcome to Grove Guardian wiki!
 
-[Grove Guardian Live](groveguardian.club)
+[Grove Guardian Live](www.groveguardian.club)
 
 * MVP list
 * Schema
