@@ -1,5 +1,7 @@
 # Grove Guardian
 ***
+### Grove Guardian is a tracking application that allows users to keep track of their plants and watering.
+
 ## New account creation and login
 ### * Users can sign up, sign in and log out
 ### * Users cannot use certain features without logging in (creating and tracking watering of plants)
