@@ -1,4 +1,4 @@
-# Grove Guardian
+# MVP List
 ***
 ### Grove Guardian is a site that allows users to keep track of their plants and watering.
 
