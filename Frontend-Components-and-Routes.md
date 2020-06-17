@@ -1,6 +1,6 @@
-# Frontend Routes
+# Frontend Components and Routes
 
-Our components are organized as follows:
+The components are organized as follows:
 * Root
   * GroveProvider
     * Router
@@ -11,6 +11,7 @@ Our components are organized as follows:
 The following routes, defined in App, will render components after the NavBar.
 * /
   * PlantList
+    * PlantSearch
     * PlantCard
 * /login
   * Login
