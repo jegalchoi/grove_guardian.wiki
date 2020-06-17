@@ -1,6 +1,6 @@
 # Sample State
 
-initialState: {
+`initialState: {
   siteIsLoading: true/false,
   formIsLoading: true/false,
   permissions: 'NOT_LOGGED_IN'/"LOGGED_IN,
@@ -13,4 +13,4 @@ initialState: {
   displayUserPlants: true/false,
   plantsNeedRefresh: true/false,
   errors: null,
-}
+}`
